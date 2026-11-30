@@ -152,6 +152,41 @@
     padding: 4px;
 }
 
+/* --- Skills --- */
+
+.skill-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.skill-table th,
+.skill-table td {
+    padding: 4px 8px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+.skill-table th[scope="row"],
+.skill-table th:first-child {
+    text-align: left;
+    font-weight: normal;
+}
+
+.skill-table thead th {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #4b5563;
+}
+
+.skill-table td[title] {
+    color: #6b7280;
+}
+
+/* Proficient skills stand out from the rest of the list */
+.skill-table tr.skill-proficient th[scope="row"] {
+    font-weight: bold;
+}
+
 .trait-error {
     margin: 8px 0 0;
     color: #b91c1c;
